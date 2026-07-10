@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Login | StreamFlix</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<section class="login-page">
+
+    <div class="auth-container">
+
+        <!-- LOGIN -->
+
+        <form id="loginForm" class="login-box active">
+
+            <div class="logo-login">
+
+                <span>▶</span>
+
+                <h2>StreamFlix</h2>
+
+            </div>
+
+            <h1>Entrar</h1>
+
+            <input
+            type="email"
+            id="email"
+            placeholder="E-mail"
+            required>
+
+            <div class="password-box">
+
+                <input
+                type="password"
+                id="senha"
+                placeholder="Senha"
+                required>
+
+                <button
+                type="button"
+                class="togglePassword"
+                data-target="senha">
+
+                    👁
+
+                </button>
+
+            </div>
+
+            
+
+            <button type="submit">
+
+                Entrar
+
+            </button>
+
+            <p>
+
+                Ainda não possui conta?
+
+                <a href="#" id="abrirCadastro">
+
+                    Criar conta
+
+                </a>
+
+            </p>
+
+        </form>
+
+        <!-- CADASTRO -->
+
+        <div class="register-box" id="registerBox">
+
+            <div class="logo-login">
+
+                <span>▶</span>
+
+                <h2>StreamFlix</h2>
+
+            </div>
+
+            <h1>Criar Conta</h1>
+
+            <form id="registerForm">
+
+                <input
+                type="text"
+                id="nomeCadastro"
+                placeholder="Nome"
+                required>
+
+                <input
+                type="email"
+                id="emailCadastro"
+                placeholder="E-mail"
+                required>
+
+                <div class="password-box">
+
+                    <input
+                    type="password"
+                    id="senhaCadastro"
+                    placeholder="Senha"
+                    required>
+
+                    <button
+                    type="button"
+                    class="togglePassword"
+                    data-target="senhaCadastro">
+
+                        👁
+
+                    </button>
+
+                </div>
+
+                <div class="password-box">
+
+                    <input
+                    type="password"
+                    id="confirmarSenha"
+                    placeholder="Confirmar senha"
+                    required>
+
+                    <button
+                    type="button"
+                    class="togglePassword"
+                    data-target="confirmarSenha">
+
+                        👁
+
+                    </button>
+
+                </div>
+
+                <button type="submit">
+
+                    Criar Conta
+
+                </button>
+
+            </form>
+
+            <p>
+
+                Já possui conta?
+
+                <a href="#" id="voltarLogin">
+
+                    Entrar
+
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<script src="js/login.js"></script>
+
+</body>
+
+</html>

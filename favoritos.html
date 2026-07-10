@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Meus Favoritos | StreamFlix</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+<body>
+
+<!-- ===========================
+HEADER
+=========================== -->
+
+<header class="header">
+
+    <div class="container header-container">
+
+        <a href="index.html" class="logo">
+
+            <span class="logo-icon">
+                ▶
+            </span>
+
+            <span class="logo-text">
+                StreamFlix
+            </span>
+
+        </a>
+
+
+        <nav class="navbar">
+
+            <ul class="nav-list">
+
+                <li>
+                    <a href="index.html">
+                        Início
+                    </a>
+                </li>
+
+                <li>
+                    <a href="filmes.html">
+                        Filmes
+                    </a>
+                </li>
+
+                
+
+                <li>
+                    <a href="favoritos.html">
+                        Favoritos
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+
+        <div class="header-actions">
+
+            <div class="search-box">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Pesquisar filmes...">
+
+    <span class="search-icon">
+        🔍
+    </span>
+
+
+    <div id="searchResults" class="search-results">
+
+    </div>
+
+
+</div>
+
+        </div>
+
+
+        <button class="menu-toggle">
+
+            ☰
+
+        </button>
+
+
+    </div>
+
+    
+
+</header>
+<br>
+<br>
+<!-- ===========================
+BANNER
+=========================== -->
+
+<section class="favorites-hero" id="favoritesHero">
+
+    <div class="hero-overlay">
+
+        <div class="container hero-content">
+
+            <span class="hero-tag">
+
+                SUA LISTA
+
+            </span>
+
+            <h1 id="heroTitle">
+
+                Meus Favoritos
+
+            </h1>
+
+            <p id="heroDescription">
+
+                Os filmes que você mais gosta.
+
+            </p>
+
+            <div class="hero-buttons">
+
+                <a
+                    href="#favoriteMovies"
+                    class="btn-primary">
+
+                    ▶ Explorar
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+FILTROS
+=========================== -->
+
+
+
+<!-- ===========================
+TOTAL
+=========================== -->
+
+<!-- ===========================
+LISTA
+=========================== -->
+
+<section class="container">
+
+    <div
+        id="favoriteMovies"
+        class="movies-grid">
+
+    </div>
+
+</section>
+
+<!-- ===========================
+EMPTY STATE
+=========================== -->
+
+<section
+    id="emptyFavorites"
+    class="empty-state">
+
+    <div>
+
+        <h2>
+
+            ❤️
+
+        </h2>
+
+        <h3>
+
+            Você ainda não possui favoritos.
+
+        </h3>
+
+        <p>
+
+            Adicione alguns filmes para encontrá-los facilmente depois.
+
+        </p>
+
+        <a
+            href="index.html"
+            class="btn-primary">
+
+            Explorar Filmes
+
+        </a>
+
+    </div>
+
+</section>
+
+<section class="container">
+
+    <p
+        class="favorite-count"
+        id="favoriteCount">
+
+        0 filmes favoritos
+
+    </p>
+
+</section>
+
+<!-- ===========================
+LISTA
+=========================== -->
+
+<section class="container">
+
+    <div
+        id="favoriteMovies"
+        class="movies-grid">
+
+    </div>
+
+</section>
+
+<!-- ===========================
+EMPTY STATE
+=========================== -->
+
+
+
+
+
+<script src="js/config.js"></script>
+<script src="js/api.js"></script>
+<script src="js/search.js"></script>
+<script src="js/favorites.js"></script>
+<script src="js/favorites-page.js"></script>
+<script src="js/search.js"></script>
+
+</body>
+
+</html>

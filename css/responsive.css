@@ -1,0 +1,225 @@
+/* ==========================================
+   RESPONSIVIDADE STREAMFLIX
+========================================== */
+
+
+/* TABLETS */
+
+@media(max-width:900px){
+
+
+.header-container{
+
+    height:70px;
+
+}
+
+
+
+.navbar{
+
+    position:absolute;
+
+    top:70px;
+
+    left:0;
+
+    width:100%;
+
+    background:rgba(15,23,42,.95);
+
+    padding:30px;
+
+    display:none;
+
+}
+
+
+
+.navbar.active{
+
+    display:block;
+
+}
+
+
+
+.nav-list{
+
+    flex-direction:column;
+
+    gap:25px;
+
+}
+
+
+
+.menu-toggle{
+
+    display:block;
+
+}
+
+
+
+.header-actions{
+
+    display:none;
+
+}
+
+
+
+.hero h1{
+
+    font-size:3rem;
+
+}
+
+
+
+.hero-content{
+
+    max-width:500px;
+
+}
+
+
+
+.movie-card{
+
+    min-width:190px;
+
+}
+
+
+}
+
+
+
+/* CELULAR */
+
+@media(max-width:600px){
+
+
+section{
+
+    padding:40px 0;
+
+}
+
+
+
+.logo-text{
+
+    font-size:1.3rem;
+
+}
+
+
+
+.hero{
+
+    height:85vh;
+
+}
+
+
+
+.hero h1{
+
+    font-size:2.2rem;
+
+}
+
+
+
+.hero p{
+
+    font-size:.95rem;
+
+}
+
+
+
+.hero-buttons{
+
+    flex-direction:column;
+
+    width:100%;
+
+}
+
+
+
+.btn-primary,
+.btn-secondary{
+
+    width:100%;
+
+}
+
+
+
+.hero-info{
+
+    gap:10px;
+
+}
+
+
+
+.movie-card{
+
+    min-width:160px;
+
+}
+
+
+
+.movie-image{
+
+    height:240px;
+
+}
+
+
+
+.section-title h2{
+
+    font-size:1.4rem;
+
+}
+
+
+
+.profile-stats{
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+
+
+.profile-card{
+
+    padding:25px;
+
+}
+
+
+}
+
+.menu-toggle{
+
+    display:none;
+
+    background:none;
+
+    color:white;
+
+    font-size:28px;
+
+}

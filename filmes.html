@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Catálogo | StreamFlix</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+
+</head>
+
+
+<body>
+
+
+    <header class="header">
+
+    <div class="container header-container">
+
+        <a href="index.html" class="logo">
+
+            <span class="logo-icon">
+                ▶
+            </span>
+
+            <span class="logo-text">
+                StreamFlix
+            </span>
+
+        </a>
+
+
+        <nav class="navbar">
+
+            <ul class="nav-list">
+
+                <li>
+                    <a href="index.html">
+                        Início
+                    </a>
+                </li>
+
+                <li>
+                    <a href="perfil.html">
+                        Perfil
+                    </a>
+                </li>
+
+                
+
+                <li>
+                    <a href="favoritos.html">
+                        Favoritos
+                    </a>
+                </li>
+
+            </ul>
+
+        </nav>
+
+
+        <div class="header-actions">
+
+            <div class="search-box">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Pesquisar filmes...">
+
+    <span class="search-icon">
+        🔍
+    </span>
+
+
+    <div id="searchResults" class="search-results">
+
+    </div>
+
+
+</div>
+
+        </div>
+
+
+        <button class="menu-toggle">
+
+            ☰
+
+        </button>
+
+
+    </div>
+
+    
+
+</header>
+
+
+<section class="catalog-banner">
+
+
+    <div class="catalog-banner-content">
+
+
+        <span class="catalog-banner-tag">
+
+            STREAMFLIX
+
+        </span>
+
+
+
+        <h1 class="catalog-title">
+
+            Todos os Filmes
+
+        </h1>
+
+
+
+        <p class="catalog-subtitle">
+
+            Explore todo o catálogo da StreamFlix e descubra seus próximos filmes favoritos.
+
+        </p>
+
+
+
+    </div>
+
+
+</section>
+
+
+
+
+<section class="catalog-content">
+
+
+    <div class="catalog-content-header">
+
+
+        <h2 class="catalog-section-title">
+
+            Catálogo Completo
+
+        </h2>
+
+
+
+        <span
+            id="catalogCount"
+            class="catalog-count">
+
+        </span>
+
+
+    </div>
+
+
+
+    <div
+        id="catalogGrid"
+        class="catalog-grid">
+
+
+    </div>
+
+
+</section>
+
+
+
+
+
+<script src="js/api.js"></script>
+<script src="js/search.js"></script>
+
+<script src="js/favorites.js"></script>
+
+<script src="js/catalogo.js"></script>
+
+
+
+</body>
+
+</html>
